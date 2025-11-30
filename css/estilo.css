@@ -1,0 +1,288 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    background: #111;
+    color: #fff;
+    padding-top: 80px;
+}
+
+/* Menu */
+.menu {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 15px 0;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: 9999;
+}
+
+.menu-div {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    color: #ff004f;
+    font-weight: bold;
+}
+
+.menu-links {
+    list-style: none;
+    display: flex;
+}
+
+.menu-links li {
+    margin-left: 25px;
+}
+
+.menu-links li a {
+    color: #fff;
+    font-size: 16px;
+}
+
+.menu-links li a:hover {
+    color: #ff004f;
+}
+/* Seção Inicio */
+.inicio {
+    position: relative;
+    height: 95vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.conteudo-inicio {
+    text-align: center;
+    max-width: 600px;
+}
+
+.imagem-perfil {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.inicio h1 {
+    font-size: 40px;
+}
+
+.inicio h2 {
+    font-size: 30px;
+    color: #ff004f;
+}
+/* Seção Sobre */
+.sobre {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 80px;
+}
+
+.sobre-img img {
+    width: 350px;
+    border-radius: 10px;
+}
+.sobre-texto {
+    margin-left: 40px;
+} 
+
+.sobre-texto h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.sobre-texto ul {
+    margin-top: 15px;
+    list-style: none;
+}
+
+.sobre-texto ul li {
+    margin-bottom: 8px;
+}
+/* Seção Formação */
+.formacao {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    padding: 70px;
+    background: rgba(0,0,0,0.5);
+}
+
+.formacao ul{
+    margin-top: 15px;
+    list-style: none;
+}
+/* Seção Portfolio */
+.portfolio {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    padding: 70px;
+    background: #161616;
+}
+
+.portfolio h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.portfolio ul{
+    margin-top: 15px;
+    text-align: left;
+}
+/* Seção Contato */
+.contato {
+    background: #0f0f10;
+    height: 100vh;
+    color: #fff;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.contato h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.contato-formulario {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+}
+
+.contato-formulario label {
+    color: #e3e3e3;
+    font-size: 14px;
+    font-weight: 600;
+}
+.contato-formulario input{
+    margin-bottom: 35px;
+}
+.contato-formulario input,
+.contato-formulario textarea {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 15px;
+    color: #fff;
+    background: #141414;
+    border-radius: 8px;
+}
+
+.contato-formulario button {
+    margin-top: 10px;
+    padding: 14px 20px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #fff;
+    background: #ff0b57;
+    border-radius: 8px;
+    cursor: pointer;
+}
+/* Tema Claro */
+.tema-claro {
+    background: #f8fafa;
+    color: #0a0a0a;
+}
+
+.tema-claro .menu {
+    background: rgba(255, 255, 255, 0.7);
+}
+
+.tema-claro .logo {
+    color: #00c8ff;
+}
+
+.tema-claro .menu-links li a {
+    color: #0a0a0a;
+}
+
+.tema-claro .menu-links li a:hover {
+    color: #00c8ff;
+}
+
+.tema-claro .inicio h1,
+.tema-claro .inicio h2 {
+    color: #0a0a0a;
+}
+
+.tema-claro .inicio h2 {
+    color: #00c8ff;
+}
+
+.tema-claro .inicio .btn {
+    background: #00c8ff;
+}
+
+.tema-claro .sobre {
+    background: #ffffff;
+    color: #0a0a0a;
+}
+
+.tema-claro .formacao {
+    background: #ffffff;
+    color: #0a0a0a;
+}
+
+.tema-claro .sobre-texto h2 {
+    color: #00c8ff;
+}
+
+.tema-claro .portfolio {
+    background: #ffffff;
+    color: #0a0a0a;
+}
+
+.tema-claro .itens span {
+    background: #00c8ff;
+}
+
+.tema-claro .barra {
+    background: #d8d8d8;
+}
+
+.tema-claro .barra div {
+    background: #00c8ff;
+}
+
+.tema-claro .contato {
+    background: #ffffff;
+    color: #0a0a0a;
+}
+
+.tema-claro .contato h2 {
+    color: #00c8ff;
+}
+
+.tema-claro .contato-formulario label {
+    color: #222;
+}
+
+.tema-claro .contato-formulario input,
+.tema-claro .contato-formulario textarea {
+    background: #ffffff;
+    color: #0a0a0a;
+}
+
+.tema-claro .contato-formulario button {
+    background: #4be7ff;
+    box-shadow: 0 8px 20px;
+}
